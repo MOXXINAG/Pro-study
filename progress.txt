@@ -1,0 +1,21 @@
+#include<iostream>
+#include<string>
+using namespace std;
+
+int main()
+ { 
+  string  course, stream, you;
+  bool courseORstream;
+ 
+ //opening
+cout<<"hello, I'm Mr study" << std::endl;
+cout<<"and you must be " <<std::endl;
+cin>>you;
+
+//fill-in
+//cout<<"first lets start by creatings your own timetable" <<std::endl;
+//cout<<"kindly enter what your studying";
+//getline(cin, course);
+
+return 0;
+}
